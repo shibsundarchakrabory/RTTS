@@ -1,0 +1,23 @@
+/* themes/light.css */
+:root {
+  --primary-color: #3498db;
+  --secondary-color: #f39c12;
+  --background-color: #ffffff;
+  --text-color: #333333;
+  --tabBar-bg-color: #04f8af;
+  --HamburgerMenu: #000000;
+  --File-Section: #f0f0f0;
+  --main-section:#e0e0e0;
+}
+
+/* themes/dark.css */
+.dark-theme {
+  --primary-color: #2980b9;
+  --secondary-color: #f1c40f;
+  --background-color: #333333;
+  --text-color: #ecf0f1;
+  --tabBar-bg-color: #058861;
+  --HamburgerMenu: #ffffff;
+  --File-Section: #535252;
+  --main-section:#212121;
+}

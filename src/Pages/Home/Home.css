@@ -1,0 +1,38 @@
+
+
+.body{
+    background: var(--background-color);
+    width: 100vw;
+    height: 100vh;
+    padding-top: 70px;
+    display: flex;
+    flex-direction: row;
+    /* padding: 10px; */
+}
+
+
+ 
+.files{
+    width: 20vw;
+    background: #2b2a2a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    border-top: 5px solid red;
+}
+
+
+.main{
+    width: 80vw;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+
